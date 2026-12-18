@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eventify – Discover Events. Create Memories.</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="#home"><i class="bi bi-calendar-event-fill me-2"></i>Eventify</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Explore Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="d-flex gap-2">
+          <a href="#" class="btn btn-outline-primary">Login</a>
+          <a href="#" class="btn btn-primary">Create Account</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero py-5" id="home">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="badge bg-secondary mb-3">Live events near you</span>
+          <h1 class="display-4 fw-bold">Discover Events. <span class="text-primary">Create Memories.</span></h1>
+          <p class="lead text-muted my-4">Find concerts, workshops, conferences and festivals, check ticket prices and register in minutes.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#events" class="btn btn-primary btn-lg">Explore Events</a>
+            <a href="#organizer" class="btn btn-secondary btn-lg">Host an Event</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img src="https://picsum.photos/seed/concert/900/600" class="img-fluid rounded-4 shadow hero-img" alt="Crowd at a live concert">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="py-5" id="categories">
+    <div class="container">
+      <h2 class="section-title text-center">Explore Events by Category</h2>
+      <p class="text-center text-muted mb-5">Pick what you love and see what's coming up.</p>
+      <div class="row g-4">
+        <div class="col-lg-2 col-md-4 col-6">
+          <div class="card category-card h-100 text-center p-3">
+            <i class="bi bi-music-note-beamed fs-1 text-primary"></i>
+            <h6 class="mt-2">Music &amp; Concerts</h6>
+            <small class="text-muted">Live shows and festivals</small>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <div class="card category-card h-100 text-center p-3">
+            <i class="bi bi-cpu fs-1 text-primary"></i>
+            <h6 class="mt-2">Technology &amp; Workshops</h6>
+            <small class="text-muted">Learn new skills hands-on</small>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <div class="card category-card h-100 text-center p-3">
+            <i class="bi bi-briefcase fs-1 text-primary"></i>
+            <h6 class="mt-2">Business Conferences</h6>
+            <small class="text-muted">Network with industry leaders</small>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <div class="card category-card h-100 text-center p-3">
+            <i class="bi bi-trophy fs-1 text-primary"></i>
+            <h6 class="mt-2">Sports Events</h6>
+            <small class="text-muted">Races, matches and meets</small>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <div class="card category-card h-100 text-center p-3">
+            <i class="bi bi-palette fs-1 text-primary"></i>
+            <h6 class="mt-2">Art &amp; Entertainment</h6>
+            <small class="text-muted">Exhibitions and performances</small>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <div class="card category-card h-100 text-center p-3">
+            <i class="bi bi-cup-hot fs-1 text-primary"></i>
+            <h6 class="mt-2">Food Festivals</h6>
+            <small class="text-muted">Taste local favourites</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 bg-light" id="events">
+    <div class="container">
+      <h2 class="section-title text-center">Upcoming Events</h2>
+      <p class="text-center text-muted mb-5">Book your spot before tickets run out.</p>
+      <div class="row g-4">
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <img src="https://picsum.photos/seed/techsummit/600/380" class="card-img-top" alt="Tech Innovators Summit">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="date-box"><span>15</span>MAR</div>
+                <div>
+                  <span class="badge bg-primary mb-1">Technology</span>
+                  <h5 class="card-title mb-0">Tech Innovators Summit</h5>
+                </div>
+              </div>
+              <p class="mb-1 text-muted"><i class="bi bi-clock me-2"></i>10:00 AM – 5:00 PM</p>
+              <p class="text-muted"><i class="bi bi-geo-alt me-2"></i>Chandigarh</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                <span class="price">₹499</span>
+                <a href="#" class="btn btn-primary btn-sm">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <img src="https://picsum.photos/seed/musicfest/600/380" class="card-img-top" alt="Summer Music Festival">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="date-box"><span>05</span>APR</div>
+                <div>
+                  <span class="badge bg-secondary mb-1">Music</span>
+                  <h5 class="card-title mb-0">Summer Music Festival</h5>
+                </div>
+              </div>
+              <p class="mb-1 text-muted"><i class="bi bi-clock me-2"></i>4:00 PM – 11:00 PM</p>
+              <p class="text-muted"><i class="bi bi-geo-alt me-2"></i>Delhi</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                <span class="price">₹1,299</span>
+                <a href="#" class="btn btn-primary btn-sm">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <img src="https://picsum.photos/seed/startup/600/380" class="card-img-top" alt="Startup Growth Conference">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="date-box"><span>22</span>APR</div>
+                <div>
+                  <span class="badge bg-info mb-1">Business</span>
+                  <h5 class="card-title mb-0">Startup Growth Conference</h5>
+                </div>
+              </div>
+              <p class="mb-1 text-muted"><i class="bi bi-clock me-2"></i>9:30 AM – 4:30 PM</p>
+              <p class="text-muted"><i class="bi bi-geo-alt me-2"></i>Gurugram</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                <span class="price">₹999</span>
+                <a href="#" class="btn btn-primary btn-sm">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <img src="https://picsum.photos/seed/marathon/600/380" class="card-img-top" alt="City Marathon 2026">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="date-box"><span>10</span>MAY</div>
+                <div>
+                  <span class="badge bg-success mb-1">Sports</span>
+                  <h5 class="card-title mb-0">City Marathon 2026</h5>
+                </div>
+              </div>
+              <p class="mb-1 text-muted"><i class="bi bi-clock me-2"></i>6:00 AM – 12:00 PM</p>
+              <p class="text-muted"><i class="bi bi-geo-alt me-2"></i>Chandigarh</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                <span class="price">₹399</span>
+                <a href="#" class="btn btn-primary btn-sm">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <img src="https://picsum.photos/seed/artexpo/600/380" class="card-img-top" alt="Creative Arts Exhibition">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="date-box"><span>18</span>MAY</div>
+                <div>
+                  <span class="badge bg-danger mb-1">Art</span>
+                  <h5 class="card-title mb-0">Creative Arts Exhibition</h5>
+                </div>
+              </div>
+              <p class="mb-1 text-muted"><i class="bi bi-clock me-2"></i>11:00 AM – 7:00 PM</p>
+              <p class="text-muted"><i class="bi bi-geo-alt me-2"></i>Jaipur</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                <span class="price">₹299</span>
+                <a href="#" class="btn btn-primary btn-sm">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100">
+            <img src="https://picsum.photos/seed/streetfood/600/380" class="card-img-top" alt="Street Food Carnival">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="date-box"><span>30</span>MAY</div>
+                <div>
+                  <span class="badge bg-warning text-dark mb-1">Food</span>
+                  <h5 class="card-title mb-0">Street Food Carnival</h5>
+                </div>
+              </div>
+              <p class="mb-1 text-muted"><i class="bi bi-clock me-2"></i>12:00 PM – 10:00 PM</p>
+              <p class="text-muted"><i class="bi bi-geo-alt me-2"></i>Ambala</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                <span class="price">₹199</span>
+                <a href="#" class="btn btn-primary btn-sm">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="featured-event rounded-4 overflow-hidden">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-6">
+            <img src="https://picsum.photos/seed/eventmonth/900/650" class="w-100 featured-img" alt="Event of the Month">
+          </div>
+          <div class="col-lg-6 p-4 p-lg-5">
+            <span class="badge bg-secondary mb-3">Event of the Month</span>
+            <h2 class="fw-bold">Summer Music Festival</h2>
+            <p class="text-muted">Two stages, 20+ artists and food stalls, all in one open-air evening. Bring your friends and make it a night to remember.</p>
+            <ul class="list-unstyled mb-4">
+              <li class="mb-1"><i class="bi bi-calendar3 text-primary me-2"></i>5 April 2026, 4:00 PM</li>
+              <li class="mb-1"><i class="bi bi-geo-alt text-primary me-2"></i>Delhi</li>
+              <li><i class="bi bi-ticket-perforated text-primary me-2"></i>Tickets from <strong>₹1,299</strong></li>
+            </ul>
+            <a href="#" class="btn btn-primary btn-lg">Book Tickets</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 bg-light" id="why">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Why Choose Eventify?</h2>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6 text-center">
+          <div class="why-icon bg-primary"><i class="bi bi-pencil-square"></i></div>
+          <h5>Easy Online Registration</h5>
+          <p class="text-muted">Register in a few taps, with no queues.</p>
+        </div>
+        <div class="col-lg-3 col-md-6 text-center">
+          <div class="why-icon bg-secondary"><i class="bi bi-patch-check"></i></div>
+          <h5>Verified Event Organizers</h5>
+          <p class="text-muted">Every organizer is checked before listing.</p>
+        </div>
+        <div class="col-lg-3 col-md-6 text-center">
+          <div class="why-icon bg-success"><i class="bi bi-grid"></i></div>
+          <h5>Multiple Event Categories</h5>
+          <p class="text-muted">From music to tech, there's something for all.</p>
+        </div>
+        <div class="col-lg-3 col-md-6 text-center">
+          <div class="why-icon bg-info"><i class="bi bi-shield-lock"></i></div>
+          <h5>Secure Ticket Booking</h5>
+          <p class="text-muted">Safe payments and instant confirmation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5" id="organizer">
+    <div class="container">
+      <div class="organizer-banner text-center text-white rounded-4 p-5">
+        <h2 class="fw-bold">Have an Event to Organize?</h2>
+        <p class="lead mb-4">Bring your ideas to life. Create, promote, and manage your events with Eventify.</p>
+        <a href="#" class="btn btn-secondary btn-lg">Start Organizing</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold">Never Miss an Event!</h2>
+      <p class="text-muted mb-4">Get new events and early-bird offers in your inbox.</p>
+      <form class="input-group mx-auto" style="max-width: 500px;" onsubmit="return false;">
+        <input type="email" class="form-control form-control-lg" placeholder="Enter your email" aria-label="Email address" required>
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer pt-5 pb-3" id="contact">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <h4 class="fw-bold"><i class="bi bi-calendar-event-fill me-2 text-secondary"></i>Eventify</h4>
+          <p class="footer-text">Discover, book and organize events for every occasion.</p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h6 class="fw-bold mb-3">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Explore Events</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#why">About Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h6 class="fw-bold mb-3">Event Categories</h6>
+          <ul class="list-unstyled">
+            <li><a href="#categories">Music &amp; Concerts</a></li>
+            <li><a href="#categories">Technology</a></li>
+            <li><a href="#categories">Business</a></li>
+            <li><a href="#categories">Food Festivals</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h6 class="fw-bold mb-3">Contact Info</h6>
+          <p class="footer-text mb-1"><i class="bi bi-geo-alt me-2"></i>Chandigarh, India</p>
+          <p class="footer-text mb-1"><i class="bi bi-telephone me-2"></i>+91 98765 43210</p>
+          <p class="footer-text mb-3"><i class="bi bi-envelope me-2"></i>hello@eventify.com</p>
+          <div class="social d-flex gap-3">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="mt-4">
+      <p class="text-center footer-text mb-0">© 2026 Eventify. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
